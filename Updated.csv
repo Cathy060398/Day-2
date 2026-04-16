@@ -1,0 +1,4 @@
+city,Total_Count,max_salary,min_salary
+Bangalore,1,60000.0,60000.0
+Chennai,2,55000.0,30000.0
+Hyderabad,1,0.0,0.0
